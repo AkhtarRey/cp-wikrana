@@ -7,29 +7,6 @@ export default function Home() {
   const [mounted, setMounted] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const features = [
-    {
-      title: "Otomatisasi Upload",
-      description: "Upload MBTiles & XYZ Tiles secara otomatis dengan satu klik",
-      icon: "⚡",
-    },
-    {
-      title: "Efisiensi Waktu",
-      description: "Hemat waktu hingga 70% dalam proses upload dan processing",
-      icon: "⏱️",
-    },
-    {
-      title: "Skalabilitas",
-      description: "Tangani lebih banyak proyek PUNA/PTSL sekaligus",
-      icon: "📈",
-    },
-    {
-      title: "Support 24/7",
-      description: "Tim support siap membantu kapan saja Anda membutuhkan",
-      icon: "💬",
-    },
-  ];
-
   useEffect(() => {
     setMounted(true);
   }, []);
@@ -98,7 +75,7 @@ export default function Home() {
                 </button>
               ))}
               <button
-                onClick={() => scrollToSection("contact")}
+                onClick={(openWhatsApp)}
                 className="bg-white text-black px-6 py-2 rounded-sm hover:bg-gray-200 transition-colors font-semibold"
               >
                 Get Started
@@ -121,7 +98,7 @@ export default function Home() {
                 ))}
                 <button
                   onClick={() => {
-                    scrollToSection("contact");
+                    openWhatsApp(),
                     setMobileMenuOpen(false);
                   }}
                   className="bg-white text-black px-6 py-3 rounded-sm hover:bg-gray-200 transition-colors font-semibold mx-4"
