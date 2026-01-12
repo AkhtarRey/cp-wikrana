@@ -23,7 +23,7 @@ export default function Home() {
   };
 
   const openWhatsApp = () => {
-    const phoneNumber = "6282192159989";
+    const phoneNumber = "6281358228283";
     const message = "Halo Wikrana, saya tertarik dengan layanan SerahPeta.";
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank");
@@ -35,9 +35,8 @@ export default function Home() {
     <div className="bg-black text-white">
       {/* Navigation */}
       <nav
-        className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-          scrolled ? "bg-black/80 backdrop-blur-xl" : "bg-transparent"
-        }`}
+        className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? "bg-black/80 backdrop-blur-xl" : "bg-transparent"
+          }`}
       >
         <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-12">
           <div className="flex justify-between items-center h-16 sm:h-14">
@@ -99,7 +98,7 @@ export default function Home() {
                 <button
                   onClick={() => {
                     openWhatsApp(),
-                    setMobileMenuOpen(false);
+                      setMobileMenuOpen(false);
                   }}
                   className="bg-white text-black px-6 py-3 rounded-sm hover:bg-gray-200 transition-colors font-semibold mx-4"
                 >
@@ -121,15 +120,15 @@ export default function Home() {
         <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.03)_1px,transparent_1px)] bg-[size:100px_100px] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_50%,black,transparent)]"></div>
 
         <div className="relative z-10 max-w-5xl mx-auto text-center px-4 sm:px-6 py-24 sm:py-32">
-          
+
           <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold mb-4 sm:mb-6 tracking-tight leading-[1.1] bg-clip-text text-transparent bg-gradient-to-b from-white to-gray-400">
-            GIS Automation
+            GIS Solutions
           </h1>
-          
+
           <p className="text-base sm:text-xl md:text-2xl text-gray-300 mb-8 sm:mb-12 font-light max-w-3xl mx-auto px-4">
-            Transformasi infrastruktur data spasial Anda dengan teknologi otomatisasi modern
+            Penerapan Software untuk Otomatisasi pekerjaan hingga Integrasi Ekosistem GIS
           </p>
-          
+
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-4">
             <button
               onClick={() => scrollToSection("product")}
@@ -158,20 +157,19 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-8 sm:gap-12 items-center mb-12 sm:mb-16">
             <div className="order-2 md:order-1">
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6 leading-tight">
-               SerahPeta: Otomatisasi Upload MBTiles & XYZ Tiles
+                SerahPeta
               </h3>
               <p className="text-base sm:text-lg text-gray-600 font-light leading-relaxed mb-6 sm:mb-8">
-                Bekerja di proyek PUNA / PTSL? SerahPeta membantu otomatisasi
-                upload MBTiles & XYZ Tiles sehingga lebih efisien biaya dan waktu,
-                serta memungkinkan menangani lebih banyak proyek.
+                Bekerja di proyek PUNA / PTSL?
+                Otomatisasikan Upload MB Tiles & XYZ Tiles dengan SerahPeta. Berani ambil Project lebih banyak dengan SerahPeta.
               </p>
-              
+
               <div className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
                 <div className="flex items-start gap-3">
                   <div className="bg-[#143079] text-white rounded-full w-5 h-5 sm:w-6 sm:h-6 flex items-center justify-center flex-shrink-0 mt-1 text-xs sm:text-sm">
                     ✓
                   </div>
-                  <p className="text-gray-700 text-sm sm:text-base">Hemat waktu hingga 70%</p>
+                  <p className="text-gray-700 text-sm sm:text-base">Efisien Biaya & Waktu</p>
                 </div>
                 <div className="flex items-start gap-3">
                   <div className="bg-[#143079] text-white rounded-full w-5 h-5 sm:w-6 sm:h-6 flex items-center justify-center flex-shrink-0 mt-1 text-xs sm:text-sm">
@@ -187,24 +185,28 @@ export default function Home() {
                 </div>
               </div>
 
+              <p className="text-base sm:text-lg text-gray-600 font-light leading-relaxed mb-6 sm:mb-8">
+                Fitur: batch upload, history upload, pause, resume, abort, terintegrasi dengan petadasar.atrbpn.go.id
+              </p>
+
               <div className="flex flex-col sm:flex-row gap-3">
                 <button
                   onClick={openWhatsApp}
                   className="bg-[#143079] text-white px-6 sm:px-8 py-3 sm:py-4 font-semibold rounded-sm hover:bg-[#0f2560] transition-all shadow-lg hover:shadow-xl text-sm sm:text-base group"
                 >
                   <span className="flex items-center justify-center gap-2">
-                    Konsultasi Gratis
+                    Konsultasi Installasi
                     <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
                   </span>
                 </button>
-                <button
+                {/* <button
                   onClick={() => document.getElementById('demo-video')?.scrollIntoView({ behavior: 'smooth' })}
                   className="border-2 border-[#143079] text-[#143079] px-6 sm:px-8 py-3 sm:py-4 font-semibold rounded-sm hover:bg-[#143079] hover:text-white transition-all text-sm sm:text-base"
                 >
                   Lihat Demo
-                </button>
+                </button> */}
               </div>
             </div>
 
@@ -228,7 +230,7 @@ export default function Home() {
             <div className="aspect-video rounded-xl overflow-hidden shadow-2xl">
               <iframe
                 className="w-full h-full"
-                src="https://www.youtube.com/embed/k0eyjAU7tV4"
+                src="https://www.youtube.com/embed/JebJUTA79Oo"
                 title="SerahPeta Demo"
                 allowFullScreen
               />
@@ -237,7 +239,7 @@ export default function Home() {
         </div>
       </section>
 
-       {/* About Section - Tentang Wikrana */}
+      {/* About Section - Tentang Wikrana */}
       <section id="about" className="bg-gradient-to-b from-black to-[#0a1a3d] py-16 sm:py-20 md:py-24 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-10 sm:gap-12 md:gap-16 items-center">
@@ -246,18 +248,18 @@ export default function Home() {
               <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 sm:mb-8">Tentang Wikrana</h2>
               <div className="space-y-4 sm:space-y-6 text-base sm:text-lg text-gray-300 leading-relaxed">
                 <p>
-                  Wikrana adalah <span className="text-white font-semibold">konsultan teknologi GIS</span> yang 
-                  mengkhususkan diri dalam pengembangan software dan otomatisasi data spasial untuk 
-                  mendukung kebutuhan pemetaan di Indonesia.
+                  Wikrana adalah <span className="text-white font-semibold">konsultan teknologi GIS</span> yang
+                  mengkhususkan diri dalam pengembangan software dan otomatisasi di sektor geospasial untuk
+                  mendukung kebutuhan perusahaan pemetaan di Indonesia.
                 </p>
                 <p>
-                  Melihat adanya kesenjangan di sektor pemetaan terkait implementasi teknologi software engineering, 
-                  kami hadir sebagai solusi komprehensif—mulai dari otomatisasi proses kerja hingga pengembangan 
+                  Melihat adanya kesenjangan di sektor pemetaan terkait implementasi teknologi software engineering,
+                  kami hadir sebagai solusi komprehensif—mulai dari otomatisasi proses kerja hingga pengembangan
                   software custom untuk kebutuhan spesifik proyek Anda.
                 </p>
                 <p>
-                  Tim kami menggabungkan keahlian GIS, software engineering, dan pemahaman mendalam 
-                  tentang workflow industri pemetaan untuk menghadirkan solusi yang tidak hanya canggih, 
+                  Tim kami menggabungkan keahlian GIS, software engineering, dan pemahaman mendalam
+                  tentang workflow industri pemetaan untuk menghadirkan solusi yang tidak hanya canggih,
                   tetapi juga praktis dan mudah diterapkan dalam operasional sehari-hari.
                 </p>
               </div>
@@ -273,9 +275,9 @@ export default function Home() {
                     </svg>
                   </div>
                   <div>
-                    <h3 className="text-xl sm:text-2xl font-bold mb-2">Visi Kami</h3>
+                    <h3 className="text-xl sm:text-2xl font-bold mb-2">Visi</h3>
                     <p className="text-gray-400 text-sm sm:text-base">
-                      Menjadi pemimpin dalam solusi GIS automation yang membantu 
+                      Menjadi pemimpin dalam solusi GIS yang membantu
                       mempercepat pembangunan infrastruktur data spasial Indonesia.
                     </p>
                   </div>
@@ -290,9 +292,9 @@ export default function Home() {
                     </svg>
                   </div>
                   <div>
-                    <h3 className="text-xl sm:text-2xl font-bold mb-2">Misi Kami</h3>
+                    <h3 className="text-xl sm:text-2xl font-bold mb-2">Misi</h3>
                     <p className="text-gray-400 text-sm sm:text-base">
-                      Menghadirkan teknologi otomatisasi yang mudah diakses, terjangkau, 
+                      Menghadirkan teknologi software yang mudah digunakan, terjangkau,
                       dan dapat meningkatkan produktivitas profesional GIS di seluruh Indonesia.
                     </p>
                   </div>
@@ -307,10 +309,10 @@ export default function Home() {
                     </svg>
                   </div>
                   <div>
-                    <h3 className="text-xl sm:text-2xl font-bold mb-2">Komitmen Kami</h3>
+                    <h3 className="text-xl sm:text-2xl font-bold mb-2">Komitmen</h3>
                     <p className="text-gray-400 text-sm sm:text-base">
-                      Memberikan dukungan penuh kepada setiap klien dengan layanan 
-                      konsultasi, training, dan technical support berkualitas tinggi.
+                      Memberikan dukungan penuh kepada setiap klien dengan layanan
+                      konsultasi dan technical support.
                     </p>
                   </div>
                 </div>
@@ -327,10 +329,10 @@ export default function Home() {
             Siap Memulai?
           </h2>
           <p className="text-base sm:text-xl md:text-2xl text-gray-400 mb-8 sm:mb-12 leading-relaxed px-4">
-            Konsultasikan kebutuhan atau permasalahan GIS Anda bersama tim ahli kami. 
-            Dapatkan solusi terbaik untuk proyek PUNA/PTSL dan kebutuhan pemetaan lainnya.
+            Konsultasikan kebutuhan atau permasalahan GIS Anda bersama tim ahli kami.
+            Dapatkan solusi terbaik untuk proyek dan kebutuhan pemetaan lainnya.
           </p>
-          
+
           <div className="flex flex-col sm:flex-row gap-4 justify-center px-4">
             <button
               onClick={openWhatsApp}
@@ -343,7 +345,7 @@ export default function Home() {
               >
                 <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
               </svg>
-              Chat WhatsApp
+              WhatsApp Chat/Call
             </button>
           </div>
         </div>
@@ -361,7 +363,7 @@ export default function Home() {
         </div>
       </footer>
 
-     {/* WhatsApp FAB */}
+      {/* WhatsApp FAB */}
       <button
         onClick={openWhatsApp}
         aria-label="Chat on WhatsApp"
