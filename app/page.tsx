@@ -249,7 +249,7 @@ export default function Home() {
               <div className="space-y-4 sm:space-y-6 text-base sm:text-lg text-gray-300 leading-relaxed">
                 <p>
                   Wikrana adalah <span className="text-white font-semibold">konsultan teknologi GIS</span> yang
-                  mengkhususkan diri dalam pengembangan software dan otomatisasi di sektor geospasial untuk
+                  mengkhususkan diri dalam pengembangan software di sektor geospasial untuk
                   mendukung kebutuhan perusahaan pemetaan di Indonesia.
                 </p>
                 <p>
@@ -259,8 +259,7 @@ export default function Home() {
                 </p>
                 <p>
                   Tim kami menggabungkan keahlian GIS, software engineering, dan pemahaman mendalam
-                  tentang workflow industri pemetaan untuk menghadirkan solusi yang tidak hanya canggih,
-                  tetapi juga praktis dan mudah diterapkan dalam operasional sehari-hari.
+                  tentang workflow industri pemetaan untuk menghadirkan solusi yang berorientasi untuk meningkatkan produktivitas pekerjaan dan perusahaan Anda.
                 </p>
               </div>
             </div>
@@ -277,8 +276,8 @@ export default function Home() {
                   <div>
                     <h3 className="text-xl sm:text-2xl font-bold mb-2">Visi</h3>
                     <p className="text-gray-400 text-sm sm:text-base">
-                      Menjadi pemimpin dalam solusi GIS yang membantu
-                      mempercepat pembangunan infrastruktur data spasial Indonesia.
+                      Menjadi mitra strategis terdepan dalam penyediaan solusi GIS 
+                      berbasis software yang solutif, inovatif, dan optimal untuk mendukung ekosistem geospasial di Indonesia.
                     </p>
                   </div>
                 </div>
@@ -294,8 +293,7 @@ export default function Home() {
                   <div>
                     <h3 className="text-xl sm:text-2xl font-bold mb-2">Misi</h3>
                     <p className="text-gray-400 text-sm sm:text-base">
-                      Menghadirkan teknologi software yang mudah digunakan, terjangkau,
-                      dan dapat meningkatkan produktivitas profesional GIS di seluruh Indonesia.
+                      Menghadirkan teknologi software yang dapat meningkatkan produktivitas sektor geospasial di seluruh Indonesia.
                     </p>
                   </div>
                 </div>
